@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "project_id": "",
+  "workflow_state": "PLANNED",
+  "updated_at": "",
+  "portfolio_mode": "single-or-series",
+  "qa_status": "NOT_RUN",
+  "delivery_status": "NOT_READY",
+  "notes": []
+}

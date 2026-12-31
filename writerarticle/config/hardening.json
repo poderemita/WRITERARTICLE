@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "hardening_core_version": "1.0.0",
+  "principles": [
+    "Same validated inputs and evidence must yield the same decision fingerprint.",
+    "Creativity may vary only inside an explicit variation contract.",
+    "Current authoritative evidence overrides stale supplied project context for volatile facts.",
+    "Domain state and sequential-loop state are separate projections of one state vector.",
+    "Only downstream artifacts of a changed dependency are invalidated and rebuilt.",
+    "Release packaging is atomic: validate, package, manifest, checksum, then deliver."
+  ],
+  "fingerprints": {
+    "algorithm": "sha256-canonical-json-v1",
+    "order_insensitive_keys": [
+      "evidence_refs",
+      "source_refs",
+      "sources",
+      "claims",
+      "requirements",
+      "dependencies",
+      "tags"
+    ],
+    "components": [
+      "input",
+      "evidence",
+      "decision",
+      "artifact"
+    ]
+  },
+  "variation_classes": [
+    "LOCKED",
+    "CONTROLLED",
+    "FREE",
+    "FORBIDDEN"
+  ],
+  "strict_unclassified_changes": true,
+  "delivery": {
+    "atomic_packaging": true,
+    "invalidate_downstream_only": true
+  },
+  "authority_order": [
+    "current_user_instruction",
+    "current_primary_source",
+    "current_authoritative_source",
+    "canonical_article_object",
+    "editorial_engine"
+  ],
+  "state_projection": {
+    "PLANNED": [
+      "INPUT",
+      "EVIDENCE",
+      "PLANNED"
+    ],
+    "RESEARCHING": [
+      "EVIDENCE",
+      "EXECUTING"
+    ],
+    "DRAFTING": [
+      "EXECUTING"
+    ],
+    "QA": [
+      "VALIDATING",
+      "CORRECTING",
+      "REVALIDATING"
+    ],
+    "DELIVERY_READY": [
+      "DELIVERY_VALIDATING"
+    ],
+    "DELIVERED": [
+      "DELIVERED",
+      "MEASURING",
+      "ITERATING"
+    ]
+  },
+  "skill": "writerarticle"
+}

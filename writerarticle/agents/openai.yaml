@@ -1,0 +1,9 @@
+interface:
+  display_name: "WRITERARTICLE"
+  short_description: "Research, write, and edit articles in US English by default"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/logo.svg"
+  brand_color: "#10665E"
+  default_prompt: "Use $writerarticle to research and draft a blog article with verified sources."
+policy:
+  allow_implicit_invocation: true

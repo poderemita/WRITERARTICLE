@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Canonical Article Object",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "thesis",
+    "intent",
+    "architecture",
+    "evidence",
+    "voice",
+    "visual_thesis",
+    "locked_facts",
+    "delivery_lineage"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "thesis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intent": {
+      "type": "string",
+      "minLength": 1
+    },
+    "architecture": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "information_gain": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "voice": {
+      "type": "string"
+    },
+    "visual_thesis": {
+      "type": "string"
+    },
+    "locked_facts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "title_lock": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "delivery_lineage": {
+      "type": "object"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+skill:
+  name: writerarticle
+  version: 5.0.0
+  schema_version: 1
+  engine_version: 5.0.0
+  type: editorial-workflow
+  topic_scope: agnostic
+  platform_focus: platform-independent blogs
+  created: 2026-09-29
+  engine:
+    mutable: false
+    root: editorial-engine
+  delivery:
+    archive: on-request-export
+    supported_article_outputs:
+    - md
+    - html
+    - docx
+    - pdf
+    - images
+    recommended_metadata:
+    - BLOG-PUBLISHING.md
+    - SOURCES.md
+  versioning:
+    behavior_changes_bump_version: true
+    explicit_export_only: true
+quality:
+  project_validator: scripts/validate_project.py
+  delivery_validator: scripts/validate_delivery.py
+  regression_suite: scripts/run_regression_suite.py
+  event_loop_regression: scripts/run_event_loop_regression.py
+  hardening_regression: scripts/run_hardening_regression.py
+hardening:
+  core_version: 1.0.0
+  config: config/hardening.json
+  canonical_article_schema: schemas/article.schema.json
+  prompt_lint: scripts/prompt_lint.py
+  regression: scripts/run_hardening_regression.py
+  delivery_dag: templates/delivery-dag.json
+reliability_envelope:
+  version: 1.0.0
+  config: config/reliability-envelope.json
+  context_routing: config/context-routing.json
+  dependency_contract: config/dependency-contract.json
+  validator: scripts/validate_reliability_envelope.py
+  non_compensatory_gates: true
+evaluation:
+  cases: evals/cases/prompts.json
+  comparison: scripts/compare_evals.py
+  context: scripts/context_report.py
+  evidence: scripts/validate_evidence.py

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reliability Envelope Config",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "framework",
+    "domain",
+    "non_compensatory_gates",
+    "canonical_flow",
+    "dimensions"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "framework": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "non_compensatory_gates": {
+      "const": true
+    },
+    "canonical_flow": {
+      "type": "array",
+      "minItems": 8
+    },
+    "dimensions": {
+      "type": "object",
+      "required": [
+        "project_intent_maturity",
+        "context_efficiency",
+        "authority_quality",
+        "structural_reliability",
+        "seml",
+        "msh",
+        "testability",
+        "delivery_integrity"
+      ]
+    }
+  }
+}

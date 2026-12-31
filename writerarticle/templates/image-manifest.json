@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "article": "",
+  "images": [
+    {
+      "file": "01-hero.jpg",
+      "role": "featured_image",
+      "art_direction": "",
+      "alt_text": "",
+      "caption": "",
+      "credit": "",
+      "focal_point": "",
+      "ai_generated_or_assisted": false,
+      "disclosure": ""
+    }
+  ]
+}

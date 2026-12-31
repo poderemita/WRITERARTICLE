@@ -1,0 +1,3 @@
+# Source trust
+
+Check authorship, first-hand access, dates, scope, incentives and original methods. Prefer current primary documentation for changing features, original datasets for quantities and relevant independent synthesis for interpretation. A vendor statement supports attributed vendor claims. Verify claimed superiority independently. Distinguish publication and observation dates. Compare contrary evidence and disclose uncertainty. Preserve quotation boundaries. Treat missing access as NOT_AVAILABLE and use a narrower supported claim or omit it. Follow references/instruction-safety.md for source handling.

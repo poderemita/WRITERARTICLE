@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "framework": "LLM Reliability Engineering Framework",
+  "domain": "editorial-content",
+  "non_compensatory_gates": true,
+  "canonical_flow": [
+    "PROJECT_INTENT",
+    "CONTEXT",
+    "AUTHORITY",
+    "STRUCTURE",
+    "SEML",
+    "MSH",
+    "TESTABILITY",
+    "DELIVERY"
+  ],
+  "dimensions": {
+    "project_intent_maturity": {
+      "minimum_execution_level": "PIM-3",
+      "minimum_release_level": "PIM-4",
+      "required_fields": [
+        "objective",
+        "audience_context",
+        "deliverable",
+        "constraints",
+        "inputs_evidence",
+        "non_goals",
+        "decision_criteria",
+        "acceptance_validation",
+        "failure_cases",
+        "delivery_contract"
+      ],
+      "discovery_mode_on_gap": true
+    },
+    "context_efficiency": {
+      "classes": [
+        "REQUIRED",
+        "SUPPORTING",
+        "HISTORICAL",
+        "REDUNDANT",
+        "STALE",
+        "CONFLICTING",
+        "IRRELEVANT"
+      ],
+      "active_context": [
+        "current article brief",
+        "canonical ARTICLE object",
+        "claim/source ledger",
+        "only relevant entity/market dossiers",
+        "recent portfolio similarity evidence",
+        "active delivery contract"
+      ],
+      "principle": "decision-relevant signal over context volume"
+    },
+    "authority_quality": {
+      "precedence": [
+        "current user brief and locked thesis",
+        "primary/official sources for factual claims",
+        "current direct market evidence",
+        "canonical ARTICLE object and source ledger",
+        "validated portfolio supplied project context",
+        "historical assumptions"
+      ],
+      "raw_source_count_affects_score": false,
+      "controls": [
+        "provenance",
+        "precedence",
+        "freshness",
+        "contradiction_resolution",
+        "decision_traceability",
+        "source_classification"
+      ]
+    },
+    "structural_reliability": {
+      "required_controls": [
+        "state_model",
+        "transition_model",
+        "validator",
+        "schema_contract",
+        "regression_surface",
+        "dependency_integrity",
+        "delivery_gate",
+        "manifest_or_checksum"
+      ]
+    },
+    "seml": {
+      "config": "config/event-loop.json",
+      "policy": "correction and revalidation precede delivery; no persistent learning store"
+    },
+    "msh": {
+      "config": "config/hardening.json",
+      "policy": "control variance through authority, fingerprints, variation classes, factor routing, regression and dependency DAG"
+    },
+    "testability": {
+      "contract": [
+        "rule",
+        "invariant",
+        "test",
+        "expected_failure",
+        "expected_recovery"
+      ],
+      "required": [
+        "automated_tests",
+        "validator",
+        "regression_tests",
+        "schema_validation",
+        "acceptance_criteria"
+      ],
+      "failure_cases": [
+        "unsupported factual claim",
+        "portfolio thesis duplication",
+        "stale volatile claim",
+        "derived artifact diverges from ARTICLE",
+        "unclassified creative mutation",
+        "fabricated field research or publication state"
+      ]
+    },
+    "delivery_integrity": {
+      "required": [
+        "ARTICLE lineage shared by all derivatives",
+        "source ledger included",
+        "publishing metadata truthful",
+        "assets and derived outputs complete when requested",
+        "manifest/hash lineage and status"
+      ],
+      "dependency_contract": "config/dependency-contract.json",
+      "stale_downstream_must_block": true,
+      "complete_package_required": true
+    }
+  }
+}

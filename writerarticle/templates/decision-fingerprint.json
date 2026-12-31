@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "input": {},
+  "evidence": {
+    "evidence_refs": []
+  },
+  "decision": {},
+  "artifact": {},
+  "fingerprints": {
+    "input_fingerprint": "",
+    "evidence_fingerprint": "",
+    "decision_fingerprint": "",
+    "artifact_fingerprint": ""
+  }
+}

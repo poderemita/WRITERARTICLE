@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "principle": "Select reading by task. Excluded paths are executable or validation resources, not default prompt context.",
+  "always_active": [
+    "SKILL.md"
+  ],
+  "on_demand": [
+    "editorial-engine/**",
+    "templates/**",
+    "config/event-loop.json",
+    "config/hardening.json",
+    "config/reliability-envelope.json",
+    "references/**",
+    "config/task-routing.json",
+    "config/language-policy.json",
+    "config/validation-policy.json"
+  ],
+  "historical": [
+    "CHANGELOG.md"
+  ],
+  "excluded": [
+    "scripts/**",
+    "tests/**",
+    "schemas/**",
+    "manifest.yaml"
+  ]
+}

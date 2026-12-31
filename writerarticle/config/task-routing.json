@@ -1,0 +1,60 @@
+{
+  "edit": [],
+  "revision": [
+    "references/editorial-decisions.md",
+    "editorial-engine/writing/editorial-methodology.md"
+  ],
+  "research": [
+    "references/instruction-safety.md",
+    "references/source-trust.md",
+    "editorial-engine/research/research-methodology.md",
+    "editorial-engine/verification/evidence.md"
+  ],
+  "seo": [
+    "editorial-engine/seo/search-methodology.md",
+    "editorial-engine/web/web-technical.md"
+  ],
+  "visuals": [
+    "editorial-engine/visuals/visual-editorial-engine.md"
+  ],
+  "series": [
+    "references/domain-workflow.md",
+    "references/editorial-decisions.md"
+  ],
+  "delivery": [
+    "editorial-engine/delivery/delivery-engine.md",
+    "config/validation-policy.json"
+  ],
+  "advanced": [
+    "config/context-routing.json",
+    "config/reliability-envelope.json",
+    "references/reliability-envelope.md",
+    "references/project-validation.md"
+  ],
+  "language": [
+    "config/language-policy.json"
+  ],
+  "risk": [
+    "editorial-engine/compliance/risk-routing.md"
+  ],
+  "article": [
+    "references/instruction-safety.md",
+    "references/source-trust.md",
+    "editorial-engine/research/research-methodology.md",
+    "editorial-engine/verification/evidence.md",
+    "references/editorial-decisions.md",
+    "editorial-engine/writing/editorial-methodology.md"
+  ],
+  "web": [
+    "editorial-engine/web/web-technical.md"
+  ],
+  "portfolio": [
+    "references/domain-workflow.md",
+    "references/editorial-decisions.md",
+    "references/instruction-safety.md",
+    "references/source-trust.md",
+    "editorial-engine/research/research-methodology.md",
+    "editorial-engine/verification/evidence.md",
+    "editorial-engine/writing/editorial-methodology.md"
+  ]
+}

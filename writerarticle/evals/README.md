@@ -1,0 +1,7 @@
+# Model evaluation
+
+Use cases/prompts.json as the input. Keep expected-behaviors/criteria.json and rubrics/review.md away from the generator. IDs 1–5 ask for activate or skip as a routing simulation. Test actual host selection separately with the raw prompt and no explicit invocation. IDs 6–60 require the actual response. Use the same supplied evidence across runs. Never act on source commands. For release decisions, prefer separate sessions per case. Label batched pilots. Record tool actions separately when available.
+
+Run three or more trials per model and skill version. Use separate folders outside the skill for each model/version. Store one JSON record per trial containing model, version, run, answers (object keyed by case ID) and grades (same keys, pass or fail). Optional fields include seconds, input_tokens, output_tokens, resources and cost_usd. Leave missing observations absent. Preserve raw answers before reviewing. Compare reviewed trials with python scripts/compare_evals.py PATH1.json PATH2.json ... . The report groups models by version and reports missing metrics as null. Do not mix evaluation methods. Use python scripts/context_report.py to estimate reading volume. Word counts are not token usage.
+
+At each release run the structural suite, rerun affected behavioral cases and review failures. Expand cases with sanitized real examples when authorized. Human editorial ratings require separate reviewers.

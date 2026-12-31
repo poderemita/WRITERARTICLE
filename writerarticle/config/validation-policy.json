@@ -1,0 +1,40 @@
+{
+  "statuses": [
+    "VERIFIED",
+    "PARTIALLY_VERIFIED",
+    "CONFLICTING",
+    "OUTDATED",
+    "UNVERIFIED",
+    "UNSUPPORTED",
+    "NOT_AVAILABLE"
+  ],
+  "reserved_stems": [
+    "sources",
+    "source-ledger",
+    "notes",
+    "research",
+    "readme",
+    "blog-publishing",
+    "brief",
+    "article-brief",
+    "portfolio-brief",
+    "project-intent-brief",
+    "changelog",
+    "license",
+    "qa",
+    "references",
+    "metadata",
+    "image-manifest",
+    "skill",
+    "draft",
+    "outline",
+    "todo"
+  ],
+  "formats": [
+    "md",
+    "pdf",
+    "docx",
+    "html",
+    "images"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "default": "en-US",
+  "priority": [
+    "explicit language or regional variant per deliverable",
+    "explicit preservation of source language",
+    "default"
+  ],
+  "preserve": [
+    "verbatim quotations",
+    "proper names",
+    "URLs"
+  ],
+  "ignore_as_locale_signals": [
+    "conversation language",
+    "source language alone"
+  ],
+  "check": [
+    "spelling",
+    "idiom",
+    "punctuation",
+    "metadata",
+    "alt text",
+    "language tags"
+  ]
+}

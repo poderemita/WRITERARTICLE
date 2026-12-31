@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": [
+    "canonical_source",
+    "delivery_files"
+  ],
+  "properties": {
+    "canonical_source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "delivery_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    }
+  }
+}

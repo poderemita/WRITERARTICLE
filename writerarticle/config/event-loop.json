@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "loop_version": "2.0",
+  "states": [
+    "INPUT",
+    "EVIDENCE",
+    "PLANNED",
+    "EXECUTING",
+    "VALIDATING",
+    "CORRECTING",
+    "REVALIDATING",
+    "DELIVERY_VALIDATING",
+    "DELIVERED",
+    "MEASURING",
+    "ITERATING"
+  ],
+  "transitions": {
+    "INPUT": [
+      "EVIDENCE"
+    ],
+    "EVIDENCE": [
+      "PLANNED"
+    ],
+    "PLANNED": [
+      "EXECUTING"
+    ],
+    "EXECUTING": [
+      "VALIDATING"
+    ],
+    "VALIDATING": [
+      "CORRECTING",
+      "DELIVERY_VALIDATING"
+    ],
+    "CORRECTING": [
+      "REVALIDATING"
+    ],
+    "REVALIDATING": [
+      "CORRECTING",
+      "DELIVERY_VALIDATING"
+    ],
+    "DELIVERY_VALIDATING": [
+      "CORRECTING",
+      "DELIVERED"
+    ],
+    "DELIVERED": [
+      "MEASURING",
+      "ITERATING"
+    ],
+    "MEASURING": [
+      "ITERATING"
+    ],
+    "ITERATING": [
+      "EVIDENCE"
+    ]
+  },
+  "blocking_severities": [
+    "P0",
+    "P1",
+    "BLOCKING"
+  ],
+  "delivery_validation_state": "DELIVERY_VALIDATING",
+  "delivered_state": "DELIVERED",
+  "principles": [
+    "Corrections must be revalidated before delivery.",
+    "Delivery is blocked by unresolved blocking corrections.",
+    "The event ledger is append-only and hash chained."
+  ],
+  "skill": "writerarticle"
+}

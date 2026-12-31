@@ -1,0 +1,4 @@
+{
+  "sources":[{"source_id":"S1","source_type":"synthetic","title":"Pilot","locator":"Fixture, row 1: 8 replies from 12 invitations","publication_date":null}],
+  "claims":[{"claim_id":"C1","statement":"Eight of twelve invitees replied.","claim_type":"quantitative","source_ids":["S1"],"evidence_status":"VERIFIED","limitations":["Synthetic example"],"review_required":false}]
+}
