@@ -31,3 +31,22 @@ Download or clone this repository. Copy the [writerarticle](writerarticle/) fold
 Review sources and rendered files before publishing. WRITERARTICLE requires your authorization to publish and cannot guarantee rankings or indexing.
 
 [Skill instructions](writerarticle/SKILL.md) · [Evaluation guide](writerarticle/evals/README.md) · [Changelog](writerarticle/CHANGELOG.md)
+
+## Technical reference
+
+| Component | Details |
+| --- | --- |
+| Skill version | 5.0.0 |
+| Codex entry point | [Instructions](writerarticle/SKILL.md) |
+| Supporting material | [Task guides](writerarticle/references/) |
+| Runtime and integrations | Python, PyYAML, and Pillow support editorial checks and image handling. Source verification needs access to the cited material. CMS access is optional. |
+
+**Installation check.** Open a new Codex session and invoke `$writerarticle`. The installed folder should contain `SKILL.md` directly. Keep its supporting directories together and store project files separately.
+
+**Verification.** Check one draft against its sources and inspect the final article and image captions before publication.
+
+## Updates and support
+
+Review the [change history](https://github.com/poderemita/WRITERARTICLE/commits/main/) for fixes and enhancements. Record the commit ID when reproducing a result. To update, replace the complete skill folder from a single revision and repeat the verification step.
+
+For help, [open an issue](https://github.com/poderemita/WRITERARTICLE/issues) with the version, operating system, steps to reproduce, and expected and actual results. Remove credentials and private project data.
